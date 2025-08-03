@@ -1,0 +1,6 @@
+@RestKafka_HostAddress = http://localhost:5225
+
+GET {{RestKafka_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
